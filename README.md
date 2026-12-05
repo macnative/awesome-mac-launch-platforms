@@ -103,6 +103,7 @@ A listing can drive attention, but it cannot compensate for an unclear product p
 | [Product Hunt](https://www.producthunt.com/launch) | `Free` | Any app, one big launch-day spike | No fee to launch or get featured; makes money on Ship/ads instead. Tue–Thu 12:01am PT launches perform best. |
 | [Show HN (Hacker News)](https://news.ycombinator.com/show) | `Free` | Technical/dev-facing apps | Must be something people can try immediately — no landing pages, no hype copy, no vote brigading. |
 | [Indie Hackers](https://www.indiehackers.com/) | `Free` | Long-term visibility + community | Not a one-day launch — a free product page that keeps indexing in Google as you post milestones. |
+| [RadarMakers](https://radarmakers.com/submit) | `Free` | Finished software products from indie makers, including Mac apps | Free listing, reviewed by hand before it goes public. Product pages carry ratings and comments. No badge or link back needed. |
 | [MacUpdate](https://www.macupdate.com/help/submit-app) | `Free` | Any Mac app | Mac-specific directory since the early 2000s; human-reviewed, rejects unfinished apps or duplicates of built-in macOS features. |
 | [SaaSHub](https://www.saashub.com/) | `Freemium` | Apps that compete with known tools | Free listing, optional paid boost. Requires a publicly usable product — no waitlists. Great "alternative to X" SEO surface. |
 | [Microlaunch](https://microlaunch.net/) | `Free` | Quick, no-review submission | Needs logo, 2–3 screenshots, tagline, and pricing model. Dofollow links. |
