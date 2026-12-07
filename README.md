@@ -118,6 +118,7 @@ A listing can drive attention, but it cannot compensate for an unclear product p
 | [AppSumo](https://appsumo.com/sell/) | `Revenue-share` | Apps open to a lifetime-deal promo | Free to apply, AppSumo takes a cut of LTD sales. Huge reach, but only makes sense if you're comfortable with steep discounting. |
 | [Gumroad Discover](https://gumroad.com/discover) | `Free listing + % fee` | Apps sold directly (outside the App Store) | Surfaces your product to Gumroad's existing buyer traffic on top of your own sales page. |
 | [Setapp](https://setapp.com/developers) | `Revenue-share` | Polished, actively maintained apps | Apply via their developer program (not open submission). Must be notarized, Developer ID signed, universal binary. High bar, but real recurring subscription revenue. |
+| [ShipDesk](https://shipdesk.dev/launch/mac) | `Freemium` | Indie Mac apps that want a week on a launch board | Weekly board, Monday to Sunday UTC. Free launch after upvoting 5 other launches; $5.99 for review within 24 hours; $19.99 featured. Dofollow link to your site. Last verified: 2026-12 |
 
 ---
 
